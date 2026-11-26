@@ -1,0 +1,18 @@
+{
+  "type": "mcp-server",
+  "name": "Cambio Uruguay",
+  "packageName": "@toolsdk-remote/io-github-eduair94-cambio-uruguay",
+  "description": "Read-only public data from cambio-uruguay.com: buy/sell rates of Uruguayan exchange houses with conversion and history, rental listings and rent statistics, used cars, product and supermarket prices, and search across the site's pages. 29 tools, hosted, no authentication.",
+  "url": "https://github.com/eduair94/cambio-uruguay/tree/main/mcp",
+  "readme": "https://github.com/eduair94/cambio-uruguay/blob/main/mcp/README.md",
+  "runtime": "node",
+  "license": "MIT",
+  "author": "eduair94",
+  "env": {},
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.cambio-uruguay.com/mcp"
+    }
+  ]
+}
